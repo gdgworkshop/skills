@@ -1,7 +1,18 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-11-30T09:32:48.562504+00:00",
+  "synced_at": "2026-12-01T17:05:54.891905+00:00",
   "releases": [
+    {
+      "version": "v2.37.0",
+      "date": "November 30, 2026",
+      "headline": "Model selector upgrade prompts and drag-in links and conversations",
+      "highlights": [
+        "Updated the model selector to group models that are not included in your current plan under an upgrade prompt and show your current plan with an upgrade button in its footer. This appears only on plans that have an upgrade available.",
+        "Updated the View Usage panel in the model selector to highlight any quota with 20% or less remaining, and to show an upgrade option when a quota is running low on plans that have an upgrade available.",
+        "Updated dragged links in the message box to show their titles the same way pasted links do, and added support for dragging a conversation from the sidebar into the message box to mention it.",
+        "Stopped suggesting plugins on the home screen or offering to add them from chat when an organization administrator disables the Marketplace, and updated plugin suggestions in chat to explain why they are unavailable."
+      ]
+    },
     {
       "version": "v2.36.0",
       "date": "November 27, 2026",
@@ -19,15 +30,6 @@
       "date": "November 25, 2026",
       "headline": "Switch models while a turn is running",
       "highlights": []
-    },
-    {
-      "version": "v2.35.1",
-      "date": "November 24, 2026",
-      "headline": "Resume conversations after restart, auto-opening plugin panels, and compressed diagnostic uploads",
-      "highlights": [
-        "Added automatic resumption on startup for active conversations interrupted by an app restart or update.",
-        "Updated plugin panel links in live agent replies to open their view automatically in the side panel."
-      ]
     }
   ]
 }
