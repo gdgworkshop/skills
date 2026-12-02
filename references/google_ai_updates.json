@@ -1,8 +1,38 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-01T17:05:59.302816+00:00",
+  "synced_at": "2026-12-02T22:28:42.326910+00:00",
   "updates": [
+    {
+      "category": "Gemma",
+      "title": "Cellgemma E4B",
+      "url": "https://huggingface.co/google/cellgemma-e4b"
+    },
+    {
+      "category": "Gemma",
+      "title": "Cellgemma",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
+    },
+    {
+      "category": "Antigravity",
+      "title": "Science",
+      "url": "https://antigravity.google/use-cases/science"
+    },
+    {
+      "category": "Google AI",
+      "title": "Scientific Data Curation Citation Verification With Google Antigravity",
+      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Antigravity Cli",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/notebooks/workbench/instances/antigravity-cli"
+    },
+    {
+      "category": "Google AI",
+      "title": "Google AI Release Notes",
+      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
+    },
     {
       "category": "Antigravity",
       "title": "Skills",
@@ -12,11 +42,6 @@
       "category": "Antigravity",
       "title": "Releases",
       "url": "https://antigravity.google/releases?tab=hub&version=2.36.0"
-    },
-    {
-      "category": "Antigravity",
-      "title": "Science",
-      "url": "https://antigravity.google/use-cases/science"
     },
     {
       "category": "Google AI",
@@ -52,31 +77,6 @@
       "category": "Google AI",
       "title": "Alloydb Omni Integration With Local Models",
       "url": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models"
-    },
-    {
-      "category": "Antigravity",
-      "title": "Artifacts",
-      "url": "https://antigravity.google/docs/artifacts"
-    },
-    {
-      "category": "Google AI",
-      "title": "Object Enrichments",
-      "url": "https://docs.cloud.google.com/storage/docs/object-enrichments/overview"
-    },
-    {
-      "category": "Google AI",
-      "title": "Cost Effective AI Context Extraction From Unstructured Gcs Data",
-      "url": "https://cloud.google.com/blog/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data"
-    },
-    {
-      "category": "Antigravity",
-      "title": "MCP Apps",
-      "url": "https://antigravity.google/docs/mcp-apps"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Semantic Governance Overview",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/govern/policies/semantic-governance-overview"
     }
   ]
 }
