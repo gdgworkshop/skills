@@ -1,7 +1,19 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-12-02T22:28:37.691844+00:00",
+  "synced_at": "2026-12-04T01:48:27.170791+00:00",
   "releases": [
+    {
+      "version": "v2.38.0",
+      "date": "December 3, 2026",
+      "headline": "Continuing automations, account privacy toggle, and context quota indicator",
+      "highlights": [
+        "Enabled scheduled automations on your computer to continue in the same conversation across runs instead of starting a new one each time. Choose Same conversation each run or New conversation each run in the Runs in dropdown when creating or editing an automation.",
+        "Added a Hide name and email toggle in Settings under Account to mask your display name, email address, and profile photo across Antigravity when screen-sharing or streaming.",
+        "Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings. The toggle is available by default on personal plans and stays off until you enable it.",
+        "Muted built-in browser tabs opened by an agent by default, and automatically muted user-opened tabs while an agent step is actively running on them.",
+        "Added support in Settings under Browser for listing cookies by site, deleting cookies for an individual site, and clearing all built-in browser data for the signed-in account."
+      ]
+    },
     {
       "version": "v2.37.0",
       "date": "November 30, 2026",
@@ -24,12 +36,6 @@
         "Added discovery for custom skills stored in `~/.agents/skills`, with skills in `~/.gemini` taking precedence if two skills share the same name.",
         "Kept disabled plugin and Marketplace controls visible in Customizations as grayed-out options with an explanation tooltip when an organization administrator turns them off, while built-in plugins continue to work."
       ]
-    },
-    {
-      "version": "v2.35.2",
-      "date": "November 25, 2026",
-      "headline": "Switch models while a turn is running",
-      "highlights": []
     }
   ]
 }

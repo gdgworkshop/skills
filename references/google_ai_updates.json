@@ -1,8 +1,68 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-02T22:28:42.326910+00:00",
+  "synced_at": "2026-12-04T01:48:31.216386+00:00",
   "updates": [
+    {
+      "category": "Google AI",
+      "title": "Google Antigravity",
+      "url": "https://marketplace.eclipse.org/content/google-antigravity"
+    },
+    {
+      "category": "Google AI",
+      "title": "Bringing Google Antigravity To Your Eclipse Ide",
+      "url": "https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Mid Conversation Instructions",
+      "url": "https://aistudio.google.com/docs/mid-conversation-instructions"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini API Mid Conversation Updates",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
+    },
+    {
+      "category": "Gemma",
+      "title": "Medgemma 2",
+      "url": "https://huggingface.co/collections/google/medgemma-2"
+    },
+    {
+      "category": "Gemma",
+      "title": "Introducing Medgemma 2 Our Most Capable Open Model For Health AI Developers",
+      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
+    },
+    {
+      "category": "Agent Development Kit (ADK)",
+      "title": "Agent Development Kit (ADK) v2.16.0",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.16.0"
+    },
+    {
+      "category": "Agent Development Kit (ADK)",
+      "title": "ADK.Dev",
+      "url": "https://adk.dev"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini 4 Live",
+      "url": "https://aistudio.google.com/docs/models/gemini-4-live"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini 4 Live Gemini 4 Live Translate",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
+    },
+    {
+      "category": "BigQuery AI",
+      "title": "Bigqueryml Syntax AI Agg",
+      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg"
+    },
+    {
+      "category": "BigQuery AI",
+      "title": "Extract Structured Insights From Across Entire Tables Of Unstructured Data With Bigquery AI",
+      "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai"
+    },
     {
       "category": "Gemma",
       "title": "Cellgemma E4B",
@@ -17,66 +77,6 @@
       "category": "Antigravity",
       "title": "Science",
       "url": "https://antigravity.google/use-cases/science"
-    },
-    {
-      "category": "Google AI",
-      "title": "Scientific Data Curation Citation Verification With Google Antigravity",
-      "url": "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Antigravity Cli",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/notebooks/workbench/instances/antigravity-cli"
-    },
-    {
-      "category": "Google AI",
-      "title": "Google AI Release Notes",
-      "url": "https://docs.cloud.google.com/vertex-ai/docs/release-notes"
-    },
-    {
-      "category": "Antigravity",
-      "title": "Skills",
-      "url": "https://antigravity.google/docs/skills"
-    },
-    {
-      "category": "Antigravity",
-      "title": "Releases",
-      "url": "https://antigravity.google/releases?tab=hub&version=2.36.0"
-    },
-    {
-      "category": "Google AI",
-      "title": "Interpreting Mass Spectra With Google Antigravity",
-      "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity"
-    },
-    {
-      "category": "Google AI",
-      "title": "Configure MCP Servers",
-      "url": "https://developers.google.com/workspace/guides/configure-mcp-servers"
-    },
-    {
-      "category": "Google AI",
-      "title": "Deploying Agents Safely In Your Enterprise",
-      "url": "https://cloud.google.com/blog/products/identity-security/deploying-agents-safely-in-your-enterprise"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Search Data Stores",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/build/vector-search-2/query-search/search-data-stores"
-    },
-    {
-      "category": "Google AI",
-      "title": "From Files To Cited Answers In One API Call Managed Ingestion And Searchdocuments In Agent Retrieval",
-      "url": "https://developers.googleblog.com/from-files-to-cited-answers-in-one-api-call-managed-ingestion-and-searchdocuments-in-agent-retrieval"
-    },
-    {
-      "category": "Google AI",
-      "title": "Omni",
-      "url": "https://cloud.google.com/alloydb/omni"
-    },
-    {
-      "category": "Google AI",
-      "title": "Alloydb Omni Integration With Local Models",
-      "url": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models"
     }
   ]
 }
