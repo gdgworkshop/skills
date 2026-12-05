@@ -1,8 +1,23 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-04T01:48:31.216386+00:00",
+  "synced_at": "2026-12-05T08:51:44.674107+00:00",
   "updates": [
+    {
+      "category": "Gemini API",
+      "title": "Caching",
+      "url": "https://aistudio.google.com/docs/caching#implicit-caching"
+    },
+    {
+      "category": "Google AI",
+      "title": "Pillowfort",
+      "url": "https://labs.google/pillowfort"
+    },
+    {
+      "category": "Google AI",
+      "title": "Try Pillowfort",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort"
+    },
     {
       "category": "Google AI",
       "title": "Google Antigravity",
@@ -62,21 +77,6 @@
       "category": "BigQuery AI",
       "title": "Extract Structured Insights From Across Entire Tables Of Unstructured Data With Bigquery AI",
       "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai"
-    },
-    {
-      "category": "Gemma",
-      "title": "Cellgemma E4B",
-      "url": "https://huggingface.co/google/cellgemma-e4b"
-    },
-    {
-      "category": "Gemma",
-      "title": "Cellgemma",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma"
-    },
-    {
-      "category": "Antigravity",
-      "title": "Science",
-      "url": "https://antigravity.google/use-cases/science"
     }
   ]
 }
