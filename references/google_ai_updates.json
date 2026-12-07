@@ -1,8 +1,13 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-06T08:37:01.885092+00:00",
+  "synced_at": "2026-12-07T09:32:34.161782+00:00",
   "updates": [
+    {
+      "category": "Google AI",
+      "title": "Formal Papers",
+      "url": "https://google-deepmind.github.io/formal-papers"
+    },
     {
       "category": "Gemini API",
       "title": "Caching",
@@ -72,11 +77,6 @@
       "category": "BigQuery AI",
       "title": "Bigqueryml Syntax AI Agg",
       "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg"
-    },
-    {
-      "category": "BigQuery AI",
-      "title": "Extract Structured Insights From Across Entire Tables Of Unstructured Data With Bigquery AI",
-      "url": "https://cloud.google.com/blog/products/data-analytics/extract-structured-insights-from-across-entire-tables-of-unstructured-data-with-bigquery-ai"
     }
   ]
 }
