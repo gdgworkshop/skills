@@ -1,7 +1,19 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-12-07T09:32:30.055110+00:00",
+  "synced_at": "2026-12-08T11:41:41.537409+00:00",
   "releases": [
+    {
+      "version": "v2.39.0",
+      "date": "December 8, 2026",
+      "headline": "Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions",
+      "highlights": [
+        "Enabled conversation forking for local desktop conversations. Open Fork Conversation on any completed turn, or select Fork from the conversation header or left sidebar menu, to choose Fork in Current Folder or Fork in New Git Worktree (for Git repositories), with a Forked from banner to return to or compare side by side with the original conversation.",
+        "Enabled personal Gemini API keys in Settings under Models > API Keys on personal Google Accounts, letting you route local conversations and commit message generation directly through the Gemini Developer API after relaunching the app.",
+        "Consolidated the Default and Request Review permission presets into a single default Request Review preset alongside Auto and Turbo, running commands inside the terminal sandbox when available and asking before sensitive operations (or before every command when the sandbox is unavailable).",
+        "Enabled the redesigned left sidebar with status-based conversation grouping by default, a Pinned section for pinned workspaces and conversations, and a unified Customize Sidebar menu for filtering, sorting (including Manual Order), and display options.",
+        "Enabled Settings Search across the Settings sidebar, Unified Search, and a dedicated Settings category in the command palette (opened directly with Option+Cmd+, on macOS or Ctrl+Alt+, on Windows and Linux), letting you search settings by label, description, option, or keyword and jump straight to the matching row."
+      ]
+    },
     {
       "version": "v2.38.0",
       "date": "December 3, 2026",
@@ -23,18 +35,6 @@
         "Updated the View Usage panel in the model selector to highlight any quota with 20% or less remaining, and to show an upgrade option when a quota is running low on plans that have an upgrade available.",
         "Updated dragged links in the message box to show their titles the same way pasted links do, and added support for dragging a conversation from the sidebar into the message box to mention it.",
         "Stopped suggesting plugins on the home screen or offering to add them from chat when an organization administrator disables the Marketplace, and updated plugin suggestions in chat to explain why they are unavailable."
-      ]
-    },
-    {
-      "version": "v2.36.0",
-      "date": "November 27, 2026",
-      "headline": "Floating composer in maximized panels, Auto mode edits, and voice context",
-      "highlights": [
-        "Added a floating composer pill at the bottom of maximized side panels with a live status bar showing agent progress, unread replies, and saved drafts; expand it to send follow-ups or start dictation without leaving the maximized view.",
-        "Expanded Auto mode to automatically approve safe file edits in other version-controlled repositories and non-replacing file additions outside your current project without prompting for confirmation.",
-        "Carried spoken context from live voice calls that end before handoff into the local conversation so the agent remembers what you discussed.",
-        "Added discovery for custom skills stored in `~/.agents/skills`, with skills in `~/.gemini` taking precedence if two skills share the same name.",
-        "Kept disabled plugin and Marketplace controls visible in Customizations as grayed-out options with an explanation tooltip when an organization administrator turns them off, while built-in plugins continue to work."
       ]
     }
   ]
