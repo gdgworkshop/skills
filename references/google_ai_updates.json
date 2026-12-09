@@ -1,8 +1,38 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-08T11:41:46.018779+00:00",
+  "synced_at": "2026-12-09T12:25:17.685058+00:00",
   "updates": [
+    {
+      "category": "Gemini API",
+      "title": "AIstudio.Google.Com",
+      "url": "https://aistudio.google.com/?model=gemini-nano-banana-3"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Nano Banana 3",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
+    },
+    {
+      "category": "Google AI",
+      "title": "On Device Structured Decisions In Google AI Edge Gallery",
+      "url": "https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery"
+    },
+    {
+      "category": "Google AI",
+      "title": "Android",
+      "url": "https://developers.google.com/ml-kit/genai/decision/android"
+    },
+    {
+      "category": "Google AI",
+      "title": "Agent Gateway",
+      "url": "https://docs.cloud.google.com/load-balancing/docs/agent-gateway"
+    },
+    {
+      "category": "Google AI",
+      "title": "Set Up Ext Alb Agent Gateway",
+      "url": "https://docs.cloud.google.com/load-balancing/docs/set-up-ext-alb-agent-gateway"
+    },
     {
       "category": "Google AI",
       "title": "Formal Papers",
@@ -47,36 +77,6 @@
       "category": "Gemma",
       "title": "Medgemma 2",
       "url": "https://huggingface.co/collections/google/medgemma-2"
-    },
-    {
-      "category": "Gemma",
-      "title": "Introducing Medgemma 2 Our Most Capable Open Model For Health AI Developers",
-      "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers"
-    },
-    {
-      "category": "Agent Development Kit (ADK)",
-      "title": "Agent Development Kit (ADK) v2.16.0",
-      "url": "https://github.com/google/adk-python/releases/tag/v2.16.0"
-    },
-    {
-      "category": "Agent Development Kit (ADK)",
-      "title": "ADK.Dev",
-      "url": "https://adk.dev"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Gemini 4 Live",
-      "url": "https://aistudio.google.com/docs/models/gemini-4-live"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Gemini 4 Live Gemini 4 Live Translate",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate"
-    },
-    {
-      "category": "BigQuery AI",
-      "title": "Bigqueryml Syntax AI Agg",
-      "url": "https://docs.cloud.google.com/bigquery/docs/reference/standard-sql/bigqueryml-syntax-ai-agg"
     }
   ]
 }
