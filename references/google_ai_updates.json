@@ -1,8 +1,48 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-09T12:25:17.685058+00:00",
+  "synced_at": "2026-12-10T15:07:33.630066+00:00",
   "updates": [
+    {
+      "category": "Google AI",
+      "title": "Google AI Ultra Eligible Coding Agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Google AI Plan In Other Apps",
+      "url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
+    },
+    {
+      "category": "Google AI",
+      "title": "Announcing ADK For Kotlin 20 Graph Based Workflows And Production Ready Agents For The Jvm",
+      "url": "https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm"
+    },
+    {
+      "category": "Agent Development Kit (ADK)",
+      "title": "Graphs",
+      "url": "https://adk.dev/graphs/#kotlin"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Whats New Gemini Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
+    },
+    {
+      "category": "Google AI",
+      "title": "Introducing Partner Plugins",
+      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins"
+    },
+    {
+      "category": "Gemini API",
+      "title": "AIstudio Agents",
+      "url": "https://aistudio.google.com/docs/aistudio-agents#managed-agents-dashboard"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Changelog",
+      "url": "https://ai.google.dev/gemini-api/docs/changelog"
+    },
     {
       "category": "Gemini API",
       "title": "AIstudio.Google.Com",
@@ -37,46 +77,6 @@
       "category": "Google AI",
       "title": "Formal Papers",
       "url": "https://google-deepmind.github.io/formal-papers"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Caching",
-      "url": "https://aistudio.google.com/docs/caching#implicit-caching"
-    },
-    {
-      "category": "Google AI",
-      "title": "Pillowfort",
-      "url": "https://labs.google/pillowfort"
-    },
-    {
-      "category": "Google AI",
-      "title": "Try Pillowfort",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort"
-    },
-    {
-      "category": "Google AI",
-      "title": "Google Antigravity",
-      "url": "https://marketplace.eclipse.org/content/google-antigravity"
-    },
-    {
-      "category": "Google AI",
-      "title": "Bringing Google Antigravity To Your Eclipse Ide",
-      "url": "https://developers.googleblog.com/en/bringing-google-antigravity-to-your-eclipse-ide"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Mid Conversation Instructions",
-      "url": "https://aistudio.google.com/docs/mid-conversation-instructions"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Gemini API Mid Conversation Updates",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates"
-    },
-    {
-      "category": "Gemma",
-      "title": "Medgemma 2",
-      "url": "https://huggingface.co/collections/google/medgemma-2"
     }
   ]
 }
