@@ -1,8 +1,38 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-10T15:07:33.630066+00:00",
+  "synced_at": "2026-12-11T16:08:57.534529+00:00",
   "updates": [
+    {
+      "category": "Google AI",
+      "title": "Files Scan",
+      "url": "https://docs.virustotal.com/reference/files-scan"
+    },
+    {
+      "category": "Google AI",
+      "title": "Securing The AI Supply Chain With Virustotal And Wiz",
+      "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Transcribe",
+      "url": "https://aistudio.google.com/docs/transcribe"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini Transcribe 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
+    },
+    {
+      "category": "Google AI",
+      "title": "Alphafold.Ebi.Ac.Uk",
+      "url": "https://alphafold.ebi.ac.uk"
+    },
+    {
+      "category": "Google AI",
+      "title": "Alphafold Kinome Mapping The Internal Wiring Of The Cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
+    },
     {
       "category": "Google AI",
       "title": "Google AI Ultra Eligible Coding Agents",
@@ -47,36 +77,6 @@
       "category": "Gemini API",
       "title": "AIstudio.Google.Com",
       "url": "https://aistudio.google.com/?model=gemini-nano-banana-3"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Nano Banana 3",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3"
-    },
-    {
-      "category": "Google AI",
-      "title": "On Device Structured Decisions In Google AI Edge Gallery",
-      "url": "https://developers.googleblog.com/en/on-device-structured-decisions-in-google-ai-edge-gallery"
-    },
-    {
-      "category": "Google AI",
-      "title": "Android",
-      "url": "https://developers.google.com/ml-kit/genai/decision/android"
-    },
-    {
-      "category": "Google AI",
-      "title": "Agent Gateway",
-      "url": "https://docs.cloud.google.com/load-balancing/docs/agent-gateway"
-    },
-    {
-      "category": "Google AI",
-      "title": "Set Up Ext Alb Agent Gateway",
-      "url": "https://docs.cloud.google.com/load-balancing/docs/set-up-ext-alb-agent-gateway"
-    },
-    {
-      "category": "Google AI",
-      "title": "Formal Papers",
-      "url": "https://google-deepmind.github.io/formal-papers"
     }
   ]
 }
