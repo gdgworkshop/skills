@@ -1,7 +1,19 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-12-11T16:08:53.453012+00:00",
+  "synced_at": "2026-12-12T15:25:45.011345+00:00",
   "releases": [
+    {
+      "version": "v2.40.0",
+      "date": "December 11, 2026",
+      "headline": "Built-in browser tab mute toggle, scroll to top, and new partner plugins",
+      "highlights": [
+        "Added a mute toggle button in the built-in browser tab strip and a right-click Mute Tab option to mute or unmute audio.",
+        "Added a floating scroll to top button in long conversations once you scroll up, letting you jump straight back to the opening prompt.",
+        "Updated plugin entries in the sidebar to appear inline under the Plugins item with a hover collapse toggle beside its options menu.",
+        "Capped the height of large square and portrait images embedded in chat responses so they fit cleanly inside the conversation view.",
+        "Improved diff tab loading so heavily rewritten files open significantly faster."
+      ]
+    },
     {
       "version": "v2.39.0",
       "date": "December 8, 2026",
@@ -24,17 +36,6 @@
         "Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings. The toggle is available by default on personal plans and stays off until you enable it.",
         "Muted built-in browser tabs opened by an agent by default, and automatically muted user-opened tabs while an agent step is actively running on them.",
         "Added support in Settings under Browser for listing cookies by site, deleting cookies for an individual site, and clearing all built-in browser data for the signed-in account."
-      ]
-    },
-    {
-      "version": "v2.37.0",
-      "date": "November 30, 2026",
-      "headline": "Model selector upgrade prompts and drag-in links and conversations",
-      "highlights": [
-        "Updated the model selector to group models that are not included in your current plan under an upgrade prompt and show your current plan with an upgrade button in its footer. This appears only on plans that have an upgrade available.",
-        "Updated the View Usage panel in the model selector to highlight any quota with 20% or less remaining, and to show an upgrade option when a quota is running low on plans that have an upgrade available.",
-        "Updated dragged links in the message box to show their titles the same way pasted links do, and added support for dragging a conversation from the sidebar into the message box to mention it.",
-        "Stopped suggesting plugins on the home screen or offering to add them from chat when an organization administrator disables the Marketplace, and updated plugin suggestions in chat to explain why they are unavailable."
       ]
     }
   ]
