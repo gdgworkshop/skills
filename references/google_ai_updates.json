@@ -1,7 +1,7 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-12T15:25:50.614113+00:00",
+  "synced_at": "2026-12-13T14:13:14.483450+00:00",
   "updates": [
     {
       "category": "Google AI",
@@ -12,6 +12,11 @@
       "category": "Google AI",
       "title": "Securing The AI Supply Chain With Virustotal And Wiz",
       "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz"
+    },
+    {
+      "category": "Google AI",
+      "title": "Run AI Agents On Kubernetes With Ax",
+      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax"
     },
     {
       "category": "Gemini API",
@@ -72,11 +77,6 @@
       "category": "Gemini API",
       "title": "Changelog",
       "url": "https://ai.google.dev/gemini-api/docs/changelog"
-    },
-    {
-      "category": "Gemini API",
-      "title": "AIstudio.Google.Com",
-      "url": "https://aistudio.google.com/?model=gemini-nano-banana-3"
     }
   ]
 }
