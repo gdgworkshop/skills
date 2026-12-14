@@ -1,8 +1,13 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-13T14:13:14.483450+00:00",
+  "synced_at": "2026-12-14T15:21:15.283853+00:00",
   "updates": [
+    {
+      "category": "Google AI",
+      "title": "Build And Query Looker From Antigravity With New Plugin",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin"
+    },
     {
       "category": "Google AI",
       "title": "Files Scan",
@@ -72,11 +77,6 @@
       "category": "Gemini API",
       "title": "AIstudio Agents",
       "url": "https://aistudio.google.com/docs/aistudio-agents#managed-agents-dashboard"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Changelog",
-      "url": "https://ai.google.dev/gemini-api/docs/changelog"
     }
   ]
 }
