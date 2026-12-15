@@ -1,8 +1,48 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-14T15:21:15.283853+00:00",
+  "synced_at": "2026-12-15T20:04:23.040653+00:00",
   "updates": [
+    {
+      "category": "Gemini API",
+      "title": "Evaluate Harbor",
+      "url": "https://docs.cloud.google.com/gemini/platform/optimize/evaluation/evaluate-harbor"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini API Release Notes",
+      "url": "https://docs.cloud.google.com/gemini/platform/release-notes"
+    },
+    {
+      "category": "Google AI",
+      "title": "Connecting The Agentic Web With Ard And AI Catalog",
+      "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog"
+    },
+    {
+      "category": "Google AI",
+      "title": "AI Catalog.Io",
+      "url": "https://ai-catalog.io"
+    },
+    {
+      "category": "Google AI",
+      "title": "Agent Platform Autorater Customization",
+      "url": "https://github.com/google/skills/tree/main/skills/cloud/agent-platform-autorater-customization"
+    },
+    {
+      "category": "Google AI",
+      "title": "Tuning Evaluation Metrics To Your Agents Domain",
+      "url": "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain"
+    },
+    {
+      "category": "Google AI",
+      "title": "Google AI v2.0.0",
+      "url": "https://github.com/google/adk-java/releases/tag/v2.0.0"
+    },
+    {
+      "category": "Agent Development Kit (ADK)",
+      "title": "Graphs",
+      "url": "https://adk.dev/graphs/#java"
+    },
     {
       "category": "Google AI",
       "title": "Build And Query Looker From Antigravity With New Plugin",
@@ -37,46 +77,6 @@
       "category": "Google AI",
       "title": "Alphafold.Ebi.Ac.Uk",
       "url": "https://alphafold.ebi.ac.uk"
-    },
-    {
-      "category": "Google AI",
-      "title": "Alphafold Kinome Mapping The Internal Wiring Of The Cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell"
-    },
-    {
-      "category": "Google AI",
-      "title": "Google AI Ultra Eligible Coding Agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Google AI Plan In Other Apps",
-      "url": "https://aistudio.google.com/docs/google-ai-plan-in-other-apps"
-    },
-    {
-      "category": "Google AI",
-      "title": "Announcing ADK For Kotlin 20 Graph Based Workflows And Production Ready Agents For The Jvm",
-      "url": "https://developers.googleblog.com/en/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm"
-    },
-    {
-      "category": "Agent Development Kit (ADK)",
-      "title": "Graphs",
-      "url": "https://adk.dev/graphs/#kotlin"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Whats New Gemini Agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent"
-    },
-    {
-      "category": "Google AI",
-      "title": "Introducing Partner Plugins",
-      "url": "https://cloud.google.com/blog/topics/partners/introducing-partner-plugins"
-    },
-    {
-      "category": "Gemini API",
-      "title": "AIstudio Agents",
-      "url": "https://aistudio.google.com/docs/aistudio-agents#managed-agents-dashboard"
     }
   ]
 }

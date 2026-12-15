@@ -1,42 +1,30 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-12-14T15:21:08.726014+00:00",
+  "synced_at": "2026-12-15T20:04:17.325791+00:00",
   "releases": [
     {
-      "version": "v2.40.0",
-      "date": "December 11, 2026",
-      "headline": "Built-in browser tab mute toggle, scroll to top, and new partner plugins",
+      "version": "v2.41.1",
+      "date": "December 15, 2026",
+      "headline": "Reduced background disk writes",
+      "highlights": []
+    },
+    {
+      "version": "v2.41.0",
+      "date": "December 15, 2026",
+      "headline": "Manual plan refresh, Overview browser launcher, and new partner plugins",
       "highlights": [
-        "Added a mute toggle button in the built-in browser tab strip and a right-click Mute Tab option to mute or unmute audio.",
-        "Added a floating scroll to top button in long conversations once you scroll up, letting you jump straight back to the opening prompt.",
-        "Updated plugin entries in the sidebar to appear inline under the Plugins item with a hover collapse toggle beside its options menu.",
-        "Capped the height of large square and portrait images embedded in chat responses so they fit cleanly inside the conversation view.",
-        "Improved diff tab loading so heavily rewritten files open significantly faster."
+        "Added manual plan and quota refresh controls to the Select plan screen, Account settings, the model selector, and quota notification cards, along with a notification when your plan updates.",
+        "Added a built-in browser launcher directly in the Overview panel alongside Review, Files, Terminal, and Plugins.",
+        "Enabled opening the side panel directly from the top-right toggle on the new conversation screen.",
+        "Enabled selecting text inside inline interactive widgets in chat messages and quoting it into your next prompt with Add to Chat.",
+        "Added a Reveal button next to Download when opening a local binary or Office file that cannot be previewed, letting you open it in your system file manager."
       ]
     },
     {
-      "version": "v2.39.0",
-      "date": "December 8, 2026",
-      "headline": "Conversation forking, personal Gemini API keys, redesigned sidebar, and consolidated permissions",
-      "highlights": [
-        "Enabled conversation forking for local desktop conversations. Open Fork Conversation on any completed turn, or select Fork from the conversation header or left sidebar menu, to choose Fork in Current Folder or Fork in New Git Worktree (for Git repositories), with a Forked from banner to return to or compare side by side with the original conversation.",
-        "Enabled personal Gemini API keys in Settings under Models > API Keys on personal Google Accounts, letting you route local conversations and commit message generation directly through the Gemini Developer API after relaunching the app.",
-        "Consolidated the Default and Request Review permission presets into a single default Request Review preset alongside Auto and Turbo, running commands inside the terminal sandbox when available and asking before sensitive operations (or before every command when the sandbox is unavailable).",
-        "Enabled the redesigned left sidebar with status-based conversation grouping by default, a Pinned section for pinned workspaces and conversations, and a unified Customize Sidebar menu for filtering, sorting (including Manual Order), and display options.",
-        "Enabled Settings Search across the Settings sidebar, Unified Search, and a dedicated Settings category in the command palette (opened directly with Option+Cmd+, on macOS or Ctrl+Alt+, on Windows and Linux), letting you search settings by label, description, option, or keyword and jump straight to the matching row."
-      ]
-    },
-    {
-      "version": "v2.38.0",
-      "date": "December 3, 2026",
-      "headline": "Continuing automations, account privacy toggle, and context quota indicator",
-      "highlights": [
-        "Enabled scheduled automations on your computer to continue in the same conversation across runs instead of starting a new one each time. Choose Same conversation each run or New conversation each run in the Runs in dropdown when creating or editing an automation.",
-        "Added a Hide name and email toggle in Settings under Account to mask your display name, email address, and profile photo across Antigravity when screen-sharing or streaming.",
-        "Added a toggle for the message box context and quota indicator in Settings under Appearance and Advanced Settings. The toggle is available by default on personal plans and stays off until you enable it.",
-        "Muted built-in browser tabs opened by an agent by default, and automatically muted user-opened tabs while an agent step is actively running on them.",
-        "Added support in Settings under Browser for listing cookies by site, deleting cookies for an individual site, and clearing all built-in browser data for the signed-in account."
-      ]
+      "version": "v2.40.1",
+      "date": "December 14, 2026",
+      "headline": "Reduces excessive background disk writes.",
+      "highlights": []
     }
   ]
 }
