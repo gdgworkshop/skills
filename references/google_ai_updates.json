@@ -1,8 +1,33 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-15T20:04:23.040653+00:00",
+  "synced_at": "2026-12-16T12:07:51.935779+00:00",
   "updates": [
+    {
+      "category": "Google AI",
+      "title": "Run Langgraph Claude Agent Sdk Agents With Agents Cli",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli"
+    },
+    {
+      "category": "Google AI",
+      "title": "Agents Cli Extensions",
+      "url": "https://github.com/google/agents-cli-extensions"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini Decision 2",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
+    },
+    {
+      "category": "Google AI",
+      "title": "Publish More Apps Google AI Studio",
+      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio"
+    },
+    {
+      "category": "Google AI",
+      "title": "Lyria 4",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4"
+    },
     {
       "category": "Gemini API",
       "title": "Evaluate Harbor",
@@ -52,31 +77,6 @@
       "category": "Google AI",
       "title": "Files Scan",
       "url": "https://docs.virustotal.com/reference/files-scan"
-    },
-    {
-      "category": "Google AI",
-      "title": "Securing The AI Supply Chain With Virustotal And Wiz",
-      "url": "https://cloud.google.com/blog/products/identity-security/securing-the-ai-supply-chain-with-virustotal-and-wiz"
-    },
-    {
-      "category": "Google AI",
-      "title": "Run AI Agents On Kubernetes With Ax",
-      "url": "https://developers.googleblog.com/run-ai-agents-on-kubernetes-with-ax"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Transcribe",
-      "url": "https://aistudio.google.com/docs/transcribe"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Gemini Transcribe 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1"
-    },
-    {
-      "category": "Google AI",
-      "title": "Alphafold.Ebi.Ac.Uk",
-      "url": "https://alphafold.ebi.ac.uk"
     }
   ]
 }
