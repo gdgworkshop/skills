@@ -1,8 +1,23 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-16T12:07:51.935779+00:00",
+  "synced_at": "2026-12-17T06:55:35.848791+00:00",
   "updates": [
+    {
+      "category": "Agent Development Kit (ADK)",
+      "title": "Agent Development Kit (ADK) v2.17.0",
+      "url": "https://github.com/google/adk-python/releases/tag/v2.17.0"
+    },
+    {
+      "category": "Agent Development Kit (ADK)",
+      "title": "ADK.Dev",
+      "url": "https://adk.dev"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini Live Duplex 1",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
+    },
     {
       "category": "Google AI",
       "title": "Run Langgraph Claude Agent Sdk Agents With Agents Cli",
@@ -34,11 +49,6 @@
       "url": "https://docs.cloud.google.com/gemini/platform/optimize/evaluation/evaluate-harbor"
     },
     {
-      "category": "Gemini API",
-      "title": "Gemini API Release Notes",
-      "url": "https://docs.cloud.google.com/gemini/platform/release-notes"
-    },
-    {
       "category": "Google AI",
       "title": "Connecting The Agentic Web With Ard And AI Catalog",
       "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog"
@@ -67,16 +77,6 @@
       "category": "Agent Development Kit (ADK)",
       "title": "Graphs",
       "url": "https://adk.dev/graphs/#java"
-    },
-    {
-      "category": "Google AI",
-      "title": "Build And Query Looker From Antigravity With New Plugin",
-      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin"
-    },
-    {
-      "category": "Google AI",
-      "title": "Files Scan",
-      "url": "https://docs.virustotal.com/reference/files-scan"
     }
   ]
 }
