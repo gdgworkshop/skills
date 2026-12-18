@@ -1,7 +1,19 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-12-17T06:55:32.101800+00:00",
+  "synced_at": "2026-12-18T06:19:11.244867+00:00",
   "releases": [
+    {
+      "version": "v2.42.0",
+      "date": "December 17, 2026",
+      "headline": "Sectioned settings, browser picker Add to Chat, and image pinch zoom",
+      "highlights": [
+        "Settings are now organized into Preferences, Agent, and System sections with dedicated Voice and Permissions screens, consolidating desktop controls into General.",
+        "Choosing a page element with the built-in browser picker now lets you send its context straight to the chat composer with Add to Chat alongside leaving a page comment.",
+        "Images in the full-screen lightbox and side-panel file or artifact previews now support cursor-anchored trackpad pinch zoom, two-finger wheel panning while zoomed, and keyboard zoom controls.",
+        "Scheduled automations referenced in chat now appear as interactive cards showing their schedule, timezone, and model, with a direct link to the automation details page and an inline Enable button for disabled local automations.",
+        "Your plan and quota status now refreshes automatically when returning to the app and every 5 seconds while the model selector or Account and Models & Usage settings are open, and onboarding pre-selects your plan when only one option is available."
+      ]
+    },
     {
       "version": "v2.41.2",
       "date": "December 15, 2026",
@@ -19,12 +31,6 @@
         "Enabled selecting text inside inline interactive widgets in chat messages and quoting it into your next prompt with Add to Chat.",
         "Added a Reveal button next to Download when opening a local binary or Office file that cannot be previewed, letting you open it in your system file manager."
       ]
-    },
-    {
-      "version": "v2.40.1",
-      "date": "December 14, 2026",
-      "headline": "Reduces excessive background disk writes.",
-      "highlights": []
     }
   ]
 }

@@ -1,8 +1,23 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-17T06:55:35.848791+00:00",
+  "synced_at": "2026-12-18T06:19:17.152094+00:00",
   "updates": [
+    {
+      "category": "Gemma",
+      "title": "Run Gemma 4 Faster On Desktop With New Litert Accelerators",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators"
+    },
+    {
+      "category": "Google AI",
+      "title": "Litert",
+      "url": "https://ai.google.dev/edge/litert"
+    },
+    {
+      "category": "Antigravity",
+      "title": "Changelog",
+      "url": "https://antigravity.google/changelog"
+    },
     {
       "category": "Agent Development Kit (ADK)",
       "title": "Agent Development Kit (ADK) v2.17.0",
@@ -12,6 +27,16 @@
       "category": "Agent Development Kit (ADK)",
       "title": "ADK.Dev",
       "url": "https://adk.dev"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini Titanium Frontier Cyber Defense",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
+    },
+    {
+      "category": "Google AI",
+      "title": "Fairwind Program",
+      "url": "https://deepmind.google/fairwind-program"
     },
     {
       "category": "Gemini API",
@@ -52,31 +77,6 @@
       "category": "Google AI",
       "title": "Connecting The Agentic Web With Ard And AI Catalog",
       "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog"
-    },
-    {
-      "category": "Google AI",
-      "title": "AI Catalog.Io",
-      "url": "https://ai-catalog.io"
-    },
-    {
-      "category": "Google AI",
-      "title": "Agent Platform Autorater Customization",
-      "url": "https://github.com/google/skills/tree/main/skills/cloud/agent-platform-autorater-customization"
-    },
-    {
-      "category": "Google AI",
-      "title": "Tuning Evaluation Metrics To Your Agents Domain",
-      "url": "https://developers.googleblog.com/en/tuning-evaluation-metrics-to-your-agents-domain"
-    },
-    {
-      "category": "Google AI",
-      "title": "Google AI v2.0.0",
-      "url": "https://github.com/google/adk-java/releases/tag/v2.0.0"
-    },
-    {
-      "category": "Agent Development Kit (ADK)",
-      "title": "Graphs",
-      "url": "https://adk.dev/graphs/#java"
     }
   ]
 }
