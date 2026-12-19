@@ -1,6 +1,6 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-12-18T06:19:11.244867+00:00",
+  "synced_at": "2026-12-19T05:57:38.293568+00:00",
   "releases": [
     {
       "version": "v2.42.0",
@@ -15,22 +15,16 @@
       ]
     },
     {
+      "version": "v2.41.3",
+      "date": "December 17, 2026",
+      "headline": "Restores inline HTML and artifact previews in the desktop app",
+      "highlights": []
+    },
+    {
       "version": "v2.41.2",
       "date": "December 15, 2026",
       "headline": "Fixes an issue that could cause unexpected sign-outs",
       "highlights": []
-    },
-    {
-      "version": "v2.41.1",
-      "date": "December 15, 2026",
-      "headline": "Manual plan refresh, Overview browser launcher, and new partner plugins",
-      "highlights": [
-        "Added manual plan and quota refresh controls to the Select plan screen, Account settings, the model selector, and quota notification cards, along with a notification when your plan updates.",
-        "Added a built-in browser launcher directly in the Overview panel alongside Review, Files, Terminal, and Plugins.",
-        "Enabled opening the side panel directly from the top-right toggle on the new conversation screen.",
-        "Enabled selecting text inside inline interactive widgets in chat messages and quoting it into your next prompt with Add to Chat.",
-        "Added a Reveal button next to Download when opening a local binary or Office file that cannot be previewed, letting you open it in your system file manager."
-      ]
     }
   ]
 }
