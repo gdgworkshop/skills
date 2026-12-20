@@ -1,8 +1,28 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-19T05:57:43.737353+00:00",
+  "synced_at": "2026-12-20T05:56:44.431881+00:00",
   "updates": [
+    {
+      "category": "Gemini API",
+      "title": "Introducing Gemini Helium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Gemini Helium",
+      "url": "https://aistudio.google.com/docs/models/gemini-helium"
+    },
+    {
+      "category": "Gemini API",
+      "title": "Go Agentic Across Robotics Domains With Gemini Helium And Google Antigravity",
+      "url": "https://developers.googleblog.com/go-agentic-across-robotics-domains-with-gemini-helium-and-google-antigravity"
+    },
+    {
+      "category": "Google AI",
+      "title": "Robotics Antigravity Plugin",
+      "url": "https://github.com/google-deepmind/robotics-antigravity-plugin"
+    },
     {
       "category": "Gemma",
       "title": "Run Gemma 4 Faster On Desktop With New Litert Accelerators",
@@ -57,26 +77,6 @@
       "category": "Gemini API",
       "title": "Gemini Decision 2",
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2"
-    },
-    {
-      "category": "Google AI",
-      "title": "Publish More Apps Google AI Studio",
-      "url": "https://developers.googleblog.com/publish-more-apps-google-ai-studio"
-    },
-    {
-      "category": "Google AI",
-      "title": "Lyria 4",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Evaluate Harbor",
-      "url": "https://docs.cloud.google.com/gemini/platform/optimize/evaluation/evaluate-harbor"
-    },
-    {
-      "category": "Google AI",
-      "title": "Connecting The Agentic Web With Ard And AI Catalog",
-      "url": "https://developers.googleblog.com/en/connecting-the-agentic-web-with-ard-and-ai-catalog"
     }
   ]
 }
