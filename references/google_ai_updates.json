@@ -1,8 +1,18 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-21T06:58:37.193714+00:00",
+  "synced_at": "2026-12-22T07:22:09.093397+00:00",
   "updates": [
+    {
+      "category": "Antigravity",
+      "title": "Antigravity Mobile",
+      "url": "https://antigravity.google/blog/antigravity-mobile"
+    },
+    {
+      "category": "Antigravity",
+      "title": "Mobile",
+      "url": "https://antigravity.google/docs/mobile/overview"
+    },
     {
       "category": "Google AI",
       "title": "Spannercg",
@@ -67,16 +77,6 @@
       "category": "Google AI",
       "title": "Fairwind Program",
       "url": "https://deepmind.google/fairwind-program"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Gemini Live Duplex 1",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1"
-    },
-    {
-      "category": "Google AI",
-      "title": "Run Langgraph Claude Agent Sdk Agents With Agents Cli",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/run-langgraph-claude-agent-sdk-agents-with-agents-cli"
     }
   ]
 }
