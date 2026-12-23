@@ -1,7 +1,19 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-12-22T07:22:04.136450+00:00",
+  "synced_at": "2026-12-23T06:55:58.182458+00:00",
   "releases": [
+    {
+      "version": "v2.43.0",
+      "date": "December 22, 2026",
+      "headline": "Enhanced file viewer, custom themes, and Remote Agents on all personal plans",
+      "highlights": [
+        "Enabled the enhanced file viewer in the desktop app, adding CSV and TSV table previews, offline sandboxed HTML and SVG previews with a Preview and Raw toggle, a file tree filter bar, a word-wrap toggle, and line-change indicators in the gutter.",
+        "Added two-way plugin sync between the desktop app and Remote Agents on the web for personal Google Accounts, syncing supported Marketplace plugin installs, enable and disable changes, and uninstalls, and sharing plugin sign-ins from Remote Agents on desktop. Newly synced plugins with local hooks pause for review before running.",
+        "Added workspace trust for local projects in the desktop app, rolling out gradually. Untrusted folders open in Restricted Mode and block repository-level MCP servers, hooks, custom agents, workflows, and executable plugin components until you trust them.",
+        "Added custom theme plugins and `/theme` in the desktop app so you can create and apply light and dark color palettes, syntax highlighting, and optional Home and Chat wallpapers, then switch presets under Settings > Appearance > Preset.",
+        "Expanded Remote Agents to all personal Google Account plans, adding Free, Google AI Plus, and Google AI Pro trials alongside Google AI Pro and Google AI Ultra."
+      ]
+    },
     {
       "version": "v2.42.0",
       "date": "December 17, 2026",
@@ -18,12 +30,6 @@
       "version": "v2.41.3",
       "date": "December 17, 2026",
       "headline": "Restores inline HTML and artifact previews in the desktop app",
-      "highlights": []
-    },
-    {
-      "version": "v2.41.2",
-      "date": "December 15, 2026",
-      "headline": "Fixes an issue that could cause unexpected sign-outs",
       "highlights": []
     }
   ]

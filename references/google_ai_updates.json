@@ -1,8 +1,18 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-22T07:22:09.093397+00:00",
+  "synced_at": "2026-12-23T06:56:04.043841+00:00",
   "updates": [
+    {
+      "category": "Google AI",
+      "title": "Bringing Real Time Security Oversight To AI Agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents"
+    },
+    {
+      "category": "Google AI",
+      "title": "Securityoversightagent.Pdf",
+      "url": "https://deepmind.google/documents/63/SecurityOversightAgent.pdf"
+    },
     {
       "category": "Antigravity",
       "title": "Antigravity Mobile",
@@ -67,16 +77,6 @@
       "category": "Agent Development Kit (ADK)",
       "title": "ADK.Dev",
       "url": "https://adk.dev"
-    },
-    {
-      "category": "Gemini API",
-      "title": "Gemini Titanium Frontier Cyber Defense",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense"
-    },
-    {
-      "category": "Google AI",
-      "title": "Fairwind Program",
-      "url": "https://deepmind.google/fairwind-program"
     }
   ]
 }
