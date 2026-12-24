@@ -1,7 +1,13 @@
 {
   "source": "https://antigravity.google/docs/changelog",
-  "synced_at": "2026-12-23T06:55:58.182458+00:00",
+  "synced_at": "2026-12-24T07:07:31.879706+00:00",
   "releases": [
+    {
+      "version": "v2.43.1",
+      "date": "December 24, 2026",
+      "headline": "Restores the Language setting in Appearance for returning signed-in users.",
+      "highlights": []
+    },
     {
       "version": "v2.43.0",
       "date": "December 22, 2026",
@@ -25,12 +31,6 @@
         "Scheduled automations referenced in chat now appear as interactive cards showing their schedule, timezone, and model, with a direct link to the automation details page and an inline Enable button for disabled local automations.",
         "Your plan and quota status now refreshes automatically when returning to the app and every 5 seconds while the model selector or Account and Models & Usage settings are open, and onboarding pre-selects your plan when only one option is available."
       ]
-    },
-    {
-      "version": "v2.41.3",
-      "date": "December 17, 2026",
-      "headline": "Restores inline HTML and artifact previews in the desktop app",
-      "highlights": []
     }
   ]
 }
