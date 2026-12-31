@@ -1,8 +1,18 @@
 {
   "source": "https://g.dev/ai/googleaitech",
   "handbook": "https://g.dev/ai/build",
-  "synced_at": "2026-12-30T07:41:07.629724+00:00",
+  "synced_at": "2026-12-31T07:44:36.545437+00:00",
   "updates": [
+    {
+      "category": "Antigravity",
+      "title": "Apps",
+      "url": "https://antigravity.google/docs/apps"
+    },
+    {
+      "category": "Antigravity",
+      "title": "Holiday Virtual Fireplace With Antigravity Apps",
+      "url": "https://antigravity.google/blog/holiday-virtual-fireplace-with-antigravity-apps"
+    },
     {
       "category": "Gemini API",
       "title": "Custom Agents",
@@ -67,16 +77,6 @@
       "category": "Google AI",
       "title": "Command Center",
       "url": "https://google.github.io/agents-cli/guide/command-center"
-    },
-    {
-      "category": "Google AI",
-      "title": "Whats New 2.0",
-      "url": "https://google.github.io/agents-cli/reference/whats-new-2.0"
-    },
-    {
-      "category": "Gemma",
-      "title": "Run Gemma 4 Faster On Desktop With New Litert Accelerators",
-      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators"
     }
   ]
 }
